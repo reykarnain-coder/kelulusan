@@ -1,0 +1,2 @@
+# kelulusan
+berjuang
